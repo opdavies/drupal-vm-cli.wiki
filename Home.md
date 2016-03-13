@@ -1,1 +1,1 @@
-Welcome to the drupal-vm-config-generator wiki!
+Welcome to the Drupal VM Generator wiki! Please visit one of the pages in the sidebar.
