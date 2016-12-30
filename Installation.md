@@ -18,8 +18,8 @@ This will clone the latest development version from GitHub and also run `compose
 
 ## Drupal VM Compatibility
 
-| Drupal VM Version | Branch | Code Status |
-| ----------------- | ------ | ----------- |
+| Drupal VM Version | Drupal VM Generator Branch | Code Status |
+| ----------------- | -------------------------- | ----------- |
 | 3.0.0 | master | <img src="https://travis-ci.org/opdavies/drupal-vm-generator.svg?branch=master"> |
 
 [0]: https://getcomposer.org/
