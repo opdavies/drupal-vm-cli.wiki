@@ -16,4 +16,10 @@ composer create-project opdavies/drupal-vm-generator:@dev drupal-vm-generator \
 
 This will clone the latest development version from GitHub and also run `composer install` to download the dependencies.
 
+## Drupal VM Compatibility
+
+| Drupal VM Version | Branch | Code Status |
+| ----------------- | ------ | ----------- |
+| 3.0.0 | master | <img src="https://travis-ci.org/opdavies/drupal-vm-generator.svg?branch=master"> |
+
 [0]: https://getcomposer.org/
