@@ -20,6 +20,6 @@ This will clone the latest development version from GitHub and also run `compose
 
 | Drupal VM Version | Drupal VM CLI Branch | Code Status |
 | ----------------- | -------------------- | ----------- |
-| 3.0.0 | master | <img src="https://travis-ci.org/opdavies/drupal-vm-cli.svg?branch=master"> |
+| 3.x | master | <img src="https://travis-ci.org/opdavies/drupal-vm-cli.svg?branch=master"> |
 
 [0]: https://getcomposer.org/
